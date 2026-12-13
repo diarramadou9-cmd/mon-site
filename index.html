@@ -3,14 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>DM Studio</title>
- <link rel="stylesheet" href="style.css">
+    <title> DM Studio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav class="menu">
+  <span class="logo">DM Studio</span>
+  <div class="liens">
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
    <h1>Bienvenue sur mon premier site !</h1> 
    <p>Je commence ma carrière de développeur web.</p>
 <button onclick="direBonjour()">Clique ici</button>
-<div class="cartes">
+<div id="services" class="cartes">
+
   <div class="carte">
     <h2>Création de Sites</h2>
     <p>Des sites modernes, rapides et adaptés aux téléphones.</p>
@@ -20,6 +28,13 @@
     <p>Gain de temps pour les professionnels grâce aux outils intelligents.</p>
   </div>
 </div>
+
+<footer id="contact" class="pied-page">
+  <h3>Un projet de site web ?</h3>
+  <p>Discutons-en ensemble dès aujourd'hui.</p>
+  <a href="mailto:contact@dmstudio.fr" class="bouton-contact">Me contacter par e-mail</a>
+</footer>
+
 <script>
   function direBonjour() {
     alert("Bravo ! Votre premier bouton interactif fonctionne !");
